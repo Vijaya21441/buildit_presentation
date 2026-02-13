@@ -3,7 +3,15 @@
 
 @custom-variant dark (&:is(.dark *));
 
-/* Custom editorial design tokens - monochrome with orange accent */
+/*
+  EDUCATION #8 — Parents Lack Visibility into Homework and Class Activities
+  Problem: Schools communicate homework, circulars, and test schedules inconsistently
+  through diaries or WhatsApp groups. Parents miss important updates, and students
+  fail to complete assignments.
+  This theme supports the pitch deck for a centralized parent-visibility platform.
+*/
+
+/* Editorial design tokens — monochrome base, accent for visibility / highlights / CTAs */
 :root {
   --background: oklch(0.08 0 0);
   --foreground: oklch(0.95 0 0);
@@ -17,6 +25,7 @@
   --secondary-foreground: oklch(0.85 0 0);
   --muted: oklch(0.25 0 0);
   --muted-foreground: oklch(0.55 0 0);
+  /* Accent: used for "visibility" highlights, key actions, and important updates */
   --accent: oklch(0.7 0.2 45);
   --accent-foreground: oklch(0.08 0 0);
   --destructive: oklch(0.577 0.245 27.325);

@@ -18,9 +18,9 @@ const ibmPlexMono = IBM_Plex_Mono({
 const bebasNeue = Bebas_Neue({ weight: "400", subsets: ["latin"], variable: "--font-bebas" })
 
 export const metadata: Metadata = {
-  title: "BUILDIT — Build Skills. Build Projects. Build Proof.",
+  title: "EDUCATION #8 — Parent Visibility & Communication Hub",
   description:
-    "Template: tinker and change texts as per your project. Includes problems, solution, project review video, MVP (at least 4), revenue model, credits, and feedback form.",
+    "Solving the problem of inconsistent school communication. Centralized platform for homework, circulars, test schedules, and class activities. Parents get real-time visibility, students complete assignments on time.",
 }
 
 export default function RootLayout({

@@ -1,10 +1,5 @@
 "use client"
-/**
- * The "Solution" section — where you explain how you’d solve the problems. It’s a grid of
- * steps that auto-highlights one by one when you scroll here, then highlights all, then
- * repeats. Good place to show your process or solution flow. Edit the `experiments` array
- * to change the steps (titles, descriptions, and grid sizes).
- */
+
 import { useState, useRef, useEffect } from "react"
 import { cn } from "@/lib/utils"
 import gsap from "gsap"
@@ -12,54 +7,60 @@ import { ScrollTrigger } from "gsap/ScrollTrigger"
 
 gsap.registerPlugin(ScrollTrigger)
 
-/** Your solution steps. "span" controls grid cell size (e.g. col-span-2 row-span-2 for a big card). */
+/**
+ * EDUCATION #8 — Parents Lack Visibility into Homework and Class Activities.
+ * Problem: Schools communicate homework, circulars, and test schedules inconsistently
+ * through diaries or WhatsApp groups; parents miss updates, students fail to complete assignments.
+ * This section shows how a centralized platform solves that.
+ */
+
 const experiments = [
   {
-    title: "Project Posted",
+    title: "One Platform, Not Diaries or WhatsApp",
     medium: "Step 1",
-    description: "Experienced developers publish real-world project ideas with clear objectives.",
+    description: "Schools post homework, circulars, and test schedules in one place instead of scattered diaries or WhatsApp groups.",
     span: "col-span-2 row-span-2",
   },
   {
-    title: "Learner Joins",
+    title: "Consistent Communication",
     medium: "Step 2",
-    description: "Students enroll in a project based on their interest and skill level.",
+    description: "No more mixed channels—every update follows the same flow so nothing gets lost.",
     span: "col-span-1 row-span-1",
   },
   {
-    title: "Learning Path Assigned",
+    title: "Parents Get Notified",
     medium: "Step 3",
-    description: "A structured roadmap is provided to guide what needs to be learned and built.",
+    description: "Real-time alerts so parents never miss important updates about homework or class activities.",
     span: "col-span-1 row-span-2",
   },
   {
-    title: "Project Development",
+    title: "Full Visibility for Parents",
     medium: "Step 4",
-    description: "Learners work on tasks by writing and implementing code themselves.",
+    description: "Parents see all homework, deadlines, circulars, and test schedules in one clear view.",
     span: "col-span-1 row-span-1",
   },
   {
-    title: "Guidance & Review",
+    title: "Students Complete Assignments",
     medium: "Step 5",
-    description: "Seniors review progress and provide direction where required.",
+    description: "With parents in the loop, students get the support and reminders needed to complete assignments on time.",
     span: "col-span-2 row-span-1",
   },
   {
-    title: "Skill Validation",
+    title: "No More Missed Updates",
     medium: "Step 6",
-    description: "Skills are evaluated based on actual project contributions.",
+    description: "Addresses the core issue: parents no longer miss updates because everything is in one place.",
     span: "col-span-1 row-span-1",
   },
   {
-    title: "Portfolio Creation",
+    title: "School–Parent–Student Link",
     medium: "Step 7",
-    description: "Completed work is added as verified project experience.",
+    description: "Teachers, parents, and students stay aligned through a single, reliable channel.",
     span: "col-span-1 row-span-1",
   },
   {
-    title: "Growth & Opportunities",
+    title: "Better Outcomes",
     medium: "Step 8",
-    description: "Skilled users unlock advanced projects and career opportunities.",
+    description: "More completed assignments and better academic results from consistent visibility and communication.",
     span: "col-span-1 row-span-1",
   },
 ]
@@ -68,7 +69,7 @@ export function WorkSection() {
   const sectionRef = useRef<HTMLElement>(null)
   const headerRef = useRef<HTMLDivElement>(null)
   const gridRef = useRef<HTMLDivElement>(null)
-  /** Which step is currently highlighted (0-based index), or null when we’re in "highlight all" phase. */
+  /** Which step is currently highlighted (0-based index), or null when we're in "highlight all" phase. */
   const [highlightedStep, setHighlightedStep] = useState<number | null>(0)
   /** When true, every card is highlighted at once (after cycling through each step). */
   const [highlightAll, setHighlightAll] = useState(false)
@@ -118,8 +119,8 @@ export function WorkSection() {
 
   /**
    * Auto-highlight cycling: when you scroll this section into view, we highlight step 0,
-   * then 1, 2, … then "highlight all", then start over. ScrollTrigger’s onEnter / onLeaveBack
-   * start the cycle; onLeave pauses it so we don’t run timers when you’re not looking.
+   * then 1, 2, … then "highlight all", then start over. ScrollTrigger's onEnter / onLeaveBack
+   * start the cycle; onLeave pauses it so we don't run timers when you're not looking.
    */
   useEffect(() => {
     if (!sectionRef.current) return
@@ -194,13 +195,15 @@ export function WorkSection() {
       {/* Section header — id="work" is used by the side nav to scroll here. */}
       <div ref={headerRef} className="mb-16 flex items-end justify-between">
         <div>
-          <span className="font-mono text-[10px] uppercase tracking-[0.3em] text-accent">02 / SOLUTION</span>
+          <span className="font-mono text-[10px] uppercase tracking-[0.3em] text-accent">
+            02 / SOLUTION
+          </span>
           <h2 className="mt-4 font-[var(--font-bebas)] text-5xl md:text-7xl tracking-tight">
-            WHAT WE BELIEVE WOULD <span className="text-accent">SOLVE</span> THESE <span className="text-red-500">PROBLEMS</span>
+            GIVING PARENTS <span className="text-accent">VISIBILITY</span> INTO HOMEWORK & <span className="text-red-500">CLASS ACTIVITIES</span>
           </h2>
         </div>
         <p className="hidden md:block max-w-xs font-mono text-xs text-muted-foreground text-right leading-relaxed">
-          after 12 hours of intense thoughtprocess
+          EDUCATION #8 — one platform instead of diaries or WhatsApp
         </p>
       </div>
 

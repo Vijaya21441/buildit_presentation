@@ -136,17 +136,7 @@ export function PrinciplesSection() {
               {mvp.number} / {mvp.titleParts[0].text.split(" ")[0]}
             </span>
 
-            <h3 className="font-[var(--font-bebas)] text-4xl md:text-6xl lg:text-7xl tracking-tight leading-none">
-              {mvp.titleParts.map((part, i) =>
-                part.highlight ? (
-                  <HighlightText key={i} parallaxSpeed={0.6}>
-                    {part.text}
-                  </HighlightText>
-                ) : (
-                  <span key={i}>{part.text}</span>
-                ),
-              )}
-            </h3>
+         
 
             {/* Description — bullet points or short line; change per MVP. */}
             <p className="mt-6 max-w-2xl font-mono text-sm text-muted-foreground leading-relaxed">
